@@ -1,0 +1,6 @@
+streamlit
+speechrecognition
+nltk
+scikit-learn
+pydub
+streamlit-audiorec
